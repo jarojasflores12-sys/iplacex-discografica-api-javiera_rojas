@@ -1,0 +1,14 @@
+﻿Proyecto Discografia - Unidad II
+Requisito: Java 21
+
+Para conectar con MongoDB Atlas, configurar la
+variable de entorno MONGODB_URI con credenciales
+propias y acceso autorizado al cluster.
+
+Base de datos: discografica-db
+
+Ejecutar:
+.\gradlew.bat bootRun
+
+Generar WAR:
+.\gradlew.bat bootWar
